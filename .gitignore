@@ -1,0 +1,72 @@
+# CMake 编译产物
+# CMake build artifacts
+build/
+bin/
+lib/
+*.a
+*.so
+*.o
+*.lo
+*.la
+*.d
+*.gcno
+*.gcda
+*.gcov
+*.lcov
+*.out
+cmake-build-debug/
+
+# Visual Studio 编译产物
+# Visual Studio build artifacts
+.vs/
+*.sln
+*.vcxproj.user
+*.vcxproj.filters
+Debug/
+Release/
+x64/
+x86/
+ARM/
+*.suo
+*.user
+*.pdb
+*.log
+*.ncb
+*.tlog
+*.idb
+*.obj
+*.ipch
+*.aps
+*.bsc
+*.sbr
+*.res
+*.res-
+
+# Linux 编译产物
+# Linux build artifacts
+*.a
+*.so
+*.o
+*.lo
+*.la
+*.d
+*.gcno
+*.gcda
+*.gcov
+*.lcov
+*.out
+*.elf
+*.ko
+*.mod
+
+# 其他常见文件
+# Other common files
+*.swp
+*.bak
+*.tmp
+*.zip
+*.tar.gz
+*.rar
+*.7z
+.DS_Store
+*.orig

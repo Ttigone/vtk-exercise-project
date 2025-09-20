@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3166daba5fad02aaac27.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "vtk_demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "vtk_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vtk_demo-Debug-12c0f01445a49de05091.json",
+					"name" : "vtk_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vtk_demo_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vtk_demo_autogen-Debug-a386d25c8503349ab880.json",
+					"name" : "vtk_demo_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vtk_demo_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vtk_demo_autogen_timestamp_deps-Debug-ca73e1e24c13d9cc3f54.json",
+					"name" : "vtk_demo_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "G:/0_self_develop_project/vtk/vtk_demo/build-vtk_demo-Desktop_Qt_6_4_3_MSVC2019_64bit-Debug",
+		"source" : "G:/0_self_develop_project/vtk/vtk_demo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
